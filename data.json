@@ -1,0 +1,16 @@
+[
+    {
+        "name": "spy x family",
+        "total_episodes": 24,
+        "watched": 0,
+        "status": "watching",
+        "rating": null
+    },
+    {
+        "name": "Kiki's Delivery service",
+        "total_episodes": 1,
+        "watched": 1,
+        "status": "completed",
+        "rating": 10
+    }
+]
