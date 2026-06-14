@@ -10,7 +10,4 @@ A lightweight, terminal-based application written in Python that allows you to m
  📦 How to Run
 Make sure you have Python 3 installed on your system.
 
-1. Clone the repository:
-```bash
-   git clone [https://github.com/far1chan/Anime-tracker.git](https://github.com/far1chan/Anime-tracker.git)
-   cd Anime-tracker
+its just a little project for now, not professional but trying
